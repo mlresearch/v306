@@ -36,7 +36,7 @@ bibtex_author: Castro-Mac\'{\i}as, Francisco M and Morales-Alvarez, Pablo and Sy
   Jos\'{e} Miguel
 author:
 - given: Francisco M
-  family: Castro-Macı́as
+  family: Castro-Macías
 - given: Pablo
   family: Morales-Alvarez
 - given: Saifuddin

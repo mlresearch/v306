@@ -39,7 +39,7 @@ bibtex_author: Vi\~{n}as Torn\'{e}, Ramon and Salazar, S\'{\i}lvia F\'{a}bregas 
 author:
 - given: Ramon
   family: Viñas Torné
-- given: Sı́lvia Fábregas
+- given: Sílvia Fábregas
   family: Salazar
 - given: Soyon
   family: Park

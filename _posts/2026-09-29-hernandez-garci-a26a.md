@@ -33,7 +33,7 @@ bibtex_author: Hern\'{a}ndez-Garc\'{\i}a, Alex and Volokhova, Alexandra and Will
   Ezekiel and Kabakibo, Dounia Shaaban and Teng, M\'{e}lisande
 author:
 - given: Alex
-  family: Hernández-Garcı́a
+  family: Hernández-García
 - given: Alexandra
   family: Volokhova
 - given: Ezekiel

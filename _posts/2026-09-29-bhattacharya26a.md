@@ -31,7 +31,7 @@ bibtex_author: Bhattacharya, Sayan and Costa, Mart\'{\i}n and Lattanzi, Silvio a
 author:
 - given: Sayan
   family: Bhattacharya
-- given: Martı́n
+- given: Martín
   family: Costa
 - given: Silvio
   family: Lattanzi
