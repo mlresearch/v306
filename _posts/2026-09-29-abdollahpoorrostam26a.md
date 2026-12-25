@@ -1,5 +1,5 @@
 ---
-title: MODEL SOUPS NEED ONLY ONE INGREDIENT
+title: Model Soups Need Only One Ingredient
 openreview: wuWRCajFj8
 abstract: Fine-tuning large pre-trained models on a target distribution often improves
   in-distribution (ID) accuracy, but at the cost of out-of-distribution (OOD) robustness
@@ -25,7 +25,7 @@ publisher: PMLR
 issn: 2640-3498
 id: abdollahpoorrostam26a
 month: 0
-tex_title: "{MODEL} {SOUPS} {NEED} {ONLY} {ONE} {INGREDIENT}"
+tex_title: "Model Soups Need Only One Ingredient"
 firstpage: 101
 lastpage: 124
 page: 101-124
